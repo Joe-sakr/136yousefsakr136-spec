@@ -1,16 +1,34 @@
-## Hi there 👋
+# Joe Sakr
 
-<!--
-**136yousefsakr136-spec/136yousefsakr136-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=500\&lines=Hello%2C+I)'m+Joe+Sakr;Python+%26+C%2B%2B+Programmer;Always+Learning+Something+New" /> \</p>
 
-Here are some ideas to get you started:
+\<p align="center">   \<i>Exploring code, building ideas, and learning along the way.\</i> \</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About Me
+
+- Programmer interested in Python and C++.
+- Currently exploring different fields of programming.
+- Learning, experimenting, and improving every day.
+- Based in Egypt.
+
+### Tech Stack
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,vscode](https://skillicons.dev/icons?i=python,cpp,vscode)" />
+\</p>
+
+### Connect With Me
+
+\<p>
+&#x20; \<a href="[https://www.instagram.com/joo.skr/](https://www.instagram.com/joo.skr/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-@joo.skr-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-@joo.skr-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Still figuring things out, one line of code at a time."\</i>
+\</p>
